@@ -1,0 +1,16 @@
+# Python/runtime caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Local environments (recreate from the exported environment files instead)
+venv/
+venv_*/
+DN_Maintenance/venv/
+
+# Editor and operating-system metadata
+.DS_Store
+Thumbs.db
+.vscode/
+__MACOSX/
