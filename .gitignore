@@ -9,6 +9,55 @@ venv/
 venv_*/
 DN_Maintenance/venv/
 
+# Local model and training assets (tracked code documents how to obtain/use them)
+LLM_GP_Project/checkpoints/
+DN_Maintenance/finetuned_model*/
+DN_Maintenance/llm_training_samples/
+checkpoints/
+*.safetensors
+*.pth
+*.pt
+*.pkl
+
+# Generated experiment outputs and evidence archives
+results/
+reports/
+archive/
+logs/
+DN_Maintenance/logs/
+DN_Maintenance/evaluation_results/
+DN_Maintenance/llm_policy_results/
+DN_Maintenance/strategy_comparison/
+DN_Maintenance/visualizations/
+DN_Maintenance/*_step_metrics_*.csv
+DN_Maintenance/detailed_reward_records.csv
+DN_Maintenance/reward_history.csv
+DN_Maintenance/reward_analysis.png
+DN_Maintenance/visualization_results/*.png
+DN_Maintenance/optimization_analysis/*.png
+DN_Maintenance/optimization_analysis/*.json
+
+# Local feeder assets, reference snapshots, and generated sample banks
+data/
+402csv/
+44馈线组非gurobi/
+MAIN/
+SKILL/
+SKILL_EXAMPLE/
+skills/
+py_scrips/
+课题二潮流调用参考/
+DN_Maintenance/backup/
+
+# Rebuildable deployment and environment bundles
+deployment_package_*.tar.gz
+deployment_package_*.tar.gz.sha256
+LLM_DN_env_*.tar.gz
+LLM_DN_env_*.tar.gz.sha256
+LLM_DN_conda_*.txt
+LLM_DN_environment_export_*.yml
+LLM_DN_ENV_RESTORE_README_*.md
+
 # Editor and operating-system metadata
 .DS_Store
 Thumbs.db
