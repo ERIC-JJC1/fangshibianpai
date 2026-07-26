@@ -36,8 +36,8 @@ class MaintenanceTaskGenerator:
                 options.append({'switch_id': sw_id, 'target_feeder': f1})
         return options
 
-    def generate_tasks(self, num_tasks=5, start_date="2025-06-01", days_span=7):
-        """生成标准化检修任务列表"""
+    def generate_tasks(self, num_tasks=5, start_date="2025-06-01", days_span=30):
+        """生成面向30天检修计划编排的标准化任务列表。"""
         tasks = []
         
         # 1. 筛选合法的检修对象 (在线路表中筛选)
@@ -81,9 +81,9 @@ class MaintenanceTaskGenerator:
         return tasks
 
     def generate_realistic_tasks(self, n_nodes=5, n_single_lines=5, n_single_switches=5, n_single_trafos=1,
-                                 start_date="2025-06-01", days_span=7, seed=None):
+                                 start_date="2025-06-01", days_span=30, seed=None):
         """
-        生成真实的检修计划，使用从DN_Maintenance移植的高级功能
+        生成真实的30天检修计划任务台账，使用从DN_Maintenance移植的高级功能。
         """
         # 导入高级任务生成功能
         from task.advanced_task_generator import generate_realistic_maintenance_plan

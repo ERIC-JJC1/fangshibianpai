@@ -1,0 +1,467 @@
+[
+  {
+    "task_id": 1,
+    "task_type": "node",
+    "feeder_id": 1,
+    "node_id": 335,
+    "node_name": "ZJJT04000204604SD_4",
+    "action": "检修",
+    "start_time": "2025-05-09 14:00",
+    "duration_h": 6,
+    "priority": 1,
+    "equipment": {
+      "lines": [
+        0,
+        5
+      ],
+      "switches": [],
+      "trafos": []
+    },
+    "equipment_counts": {
+      "lines": 2,
+      "switches": 0,
+      "trafos": 0
+    },
+    "affected_buses": [
+      335
+    ],
+    "needs_transfer": true,
+    "desc": "节点ZJJT04000204604SD_4(335)检修计划",
+    "created_at": "2026-04-11T13:21:48.931277",
+    "status": "pending"
+  },
+  {
+    "task_id": 2,
+    "task_type": "node",
+    "feeder_id": 1,
+    "node_id": 396,
+    "node_name": "WLYBQBGYHWGMD_93",
+    "action": "检修",
+    "start_time": "2025-05-09 17:00",
+    "duration_h": 4,
+    "priority": 3,
+    "equipment": {
+      "lines": [
+        1,
+        11
+      ],
+      "switches": [],
+      "trafos": []
+    },
+    "equipment_counts": {
+      "lines": 2,
+      "switches": 0,
+      "trafos": 0
+    },
+    "affected_buses": [
+      396
+    ],
+    "needs_transfer": true,
+    "desc": "节点WLYBQBGYHWGMD_93(396)检修计划",
+    "created_at": "2026-04-11T13:21:48.935782",
+    "status": "pending"
+  },
+  {
+    "task_id": 3,
+    "task_type": "node",
+    "feeder_id": 1,
+    "node_id": 226,
+    "node_name": "TBWLZYZHFMD_300",
+    "action": "检修",
+    "start_time": "2025-05-30 12:00",
+    "duration_h": 4,
+    "priority": 2,
+    "equipment": {
+      "lines": [
+        302
+      ],
+      "switches": [],
+      "trafos": []
+    },
+    "equipment_counts": {
+      "lines": 1,
+      "switches": 0,
+      "trafos": 0
+    },
+    "affected_buses": [
+      226
+    ],
+    "needs_transfer": true,
+    "desc": "节点TBWLZYZHFMD_300(226)检修计划",
+    "created_at": "2026-04-11T13:21:48.940221",
+    "status": "pending"
+  },
+  {
+    "task_id": 4,
+    "task_type": "node",
+    "feeder_id": 2,
+    "node_id": 340,
+    "node_name": "MT2GYHWGMD_42",
+    "action": "检修",
+    "start_time": "2025-05-10 12:00",
+    "duration_h": 4,
+    "priority": 1,
+    "equipment": {
+      "lines": [
+        90,
+        134
+      ],
+      "switches": [],
+      "trafos": []
+    },
+    "equipment_counts": {
+      "lines": 2,
+      "switches": 0,
+      "trafos": 0
+    },
+    "affected_buses": [
+      340
+    ],
+    "needs_transfer": true,
+    "desc": "节点MT2GYHWGMD_42(340)检修计划",
+    "created_at": "2026-04-11T13:21:48.944595",
+    "status": "pending"
+  },
+  {
+    "task_id": 5,
+    "task_type": "node",
+    "feeder_id": 2,
+    "node_id": 29,
+    "node_name": "YTJMXFZZYXBMD_123",
+    "action": "检修",
+    "start_time": "2025-05-30 14:00",
+    "duration_h": 8,
+    "priority": 2,
+    "equipment": {
+      "lines": [
+        20,
+        146
+      ],
+      "switches": [],
+      "trafos": []
+    },
+    "equipment_counts": {
+      "lines": 2,
+      "switches": 0,
+      "trafos": 0
+    },
+    "affected_buses": [
+      29
+    ],
+    "needs_transfer": true,
+    "desc": "节点YTJMXFZZYXBMD_123(29)检修计划",
+    "created_at": "2026-04-11T13:21:48.949032",
+    "status": "pending"
+  },
+  {
+    "task_id": 6,
+    "task_type": "node",
+    "feeder_id": 1,
+    "node_id": 309,
+    "node_name": "YTLSZ605MD_376",
+    "action": "检修",
+    "start_time": "2025-05-20 15:00",
+    "duration_h": 6,
+    "priority": 1,
+    "equipment": {
+      "lines": [
+        222,
+        239
+      ],
+      "switches": [],
+      "trafos": []
+    },
+    "equipment_counts": {
+      "lines": 2,
+      "switches": 0,
+      "trafos": 0
+    },
+    "affected_buses": [
+      309
+    ],
+    "needs_transfer": true,
+    "desc": "节点YTLSZ605MD_376(309)检修计划",
+    "created_at": "2026-04-11T13:21:48.953421",
+    "status": "pending"
+  },
+  {
+    "task_id": 7,
+    "task_type": "node",
+    "feeder_id": 2,
+    "node_id": 45,
+    "node_name": "TQJGLSZB2ZYXB803KGZBYQMD_138",
+    "action": "检修",
+    "start_time": "2025-05-05 17:00",
+    "duration_h": 8,
+    "priority": 1,
+    "equipment": {
+      "lines": [
+        147
+      ],
+      "switches": [],
+      "trafos": []
+    },
+    "equipment_counts": {
+      "lines": 1,
+      "switches": 0,
+      "trafos": 0
+    },
+    "affected_buses": [
+      45
+    ],
+    "needs_transfer": true,
+    "desc": "节点TQJGLSZB2ZYXB803KGZBYQMD_138(45)检修计划",
+    "created_at": "2026-04-11T13:21:48.957866",
+    "status": "pending"
+  },
+  {
+    "task_id": 8,
+    "task_type": "node",
+    "feeder_id": 2,
+    "node_id": 61,
+    "node_name": "MZZ602MD_152",
+    "action": "检修",
+    "start_time": "2025-05-06 11:00",
+    "duration_h": 8,
+    "priority": 1,
+    "equipment": {
+      "lines": [
+        75,
+        104
+      ],
+      "switches": [],
+      "trafos": []
+    },
+    "equipment_counts": {
+      "lines": 2,
+      "switches": 0,
+      "trafos": 0
+    },
+    "affected_buses": [
+      61
+    ],
+    "needs_transfer": true,
+    "desc": "节点MZZ602MD_152(61)检修计划",
+    "created_at": "2026-04-11T13:21:48.962270",
+    "status": "pending"
+  },
+  {
+    "task_id": 9,
+    "task_type": "node",
+    "feeder_id": 1,
+    "node_id": 353,
+    "node_name": "DLZJTSD_54",
+    "action": "检修",
+    "start_time": "2025-05-18 12:00",
+    "duration_h": 4,
+    "priority": 1,
+    "equipment": {
+      "lines": [
+        315,
+        399
+      ],
+      "switches": [],
+      "trafos": []
+    },
+    "equipment_counts": {
+      "lines": 2,
+      "switches": 0,
+      "trafos": 0
+    },
+    "affected_buses": [
+      353
+    ],
+    "needs_transfer": true,
+    "desc": "节点DLZJTSD_54(353)检修计划",
+    "created_at": "2026-04-11T13:21:48.966739",
+    "status": "pending"
+  },
+  {
+    "task_id": 10,
+    "task_type": "node",
+    "feeder_id": 2,
+    "node_id": 358,
+    "node_name": "MX_59",
+    "action": "检修",
+    "start_time": "2025-05-17 16:00",
+    "duration_h": 4,
+    "priority": 1,
+    "equipment": {
+      "lines": [
+        173
+      ],
+      "switches": [],
+      "trafos": []
+    },
+    "equipment_counts": {
+      "lines": 1,
+      "switches": 0,
+      "trafos": 0
+    },
+    "affected_buses": [
+      358
+    ],
+    "needs_transfer": true,
+    "desc": "节点MX_59(358)检修计划",
+    "created_at": "2026-04-11T13:21:48.971226",
+    "status": "pending"
+  },
+  {
+    "task_id": 11,
+    "task_type": "node",
+    "feeder_id": 1,
+    "node_id": 307,
+    "node_name": "YTLSZSTCWL1ZBGD_374",
+    "action": "检修",
+    "start_time": "2025-05-02 10:00",
+    "duration_h": 4,
+    "priority": 3,
+    "equipment": {
+      "lines": [
+        287
+      ],
+      "switches": [],
+      "trafos": []
+    },
+    "equipment_counts": {
+      "lines": 1,
+      "switches": 0,
+      "trafos": 0
+    },
+    "affected_buses": [
+      307
+    ],
+    "needs_transfer": true,
+    "desc": "节点YTLSZSTCWL1ZBGD_374(307)检修计划",
+    "created_at": "2026-04-11T13:21:48.975681",
+    "status": "pending"
+  },
+  {
+    "task_id": 12,
+    "task_type": "node",
+    "feeder_id": 3,
+    "node_id": 140,
+    "node_name": "BSJTSSDXZYZHFSD_223",
+    "action": "检修",
+    "start_time": "2025-05-08 17:00",
+    "duration_h": 6,
+    "priority": 1,
+    "equipment": {
+      "lines": [
+        196,
+        382
+      ],
+      "switches": [],
+      "trafos": []
+    },
+    "equipment_counts": {
+      "lines": 2,
+      "switches": 0,
+      "trafos": 0
+    },
+    "affected_buses": [
+      140
+    ],
+    "needs_transfer": true,
+    "desc": "节点BSJTSSDXZYZHFSD_223(140)检修计划",
+    "created_at": "2026-04-11T13:21:48.980130",
+    "status": "pending"
+  },
+  {
+    "task_id": 13,
+    "task_type": "node",
+    "feeder_id": 1,
+    "node_id": 234,
+    "node_name": "YTLSZBQZTYWLY1ZBGD_308",
+    "action": "检修",
+    "start_time": "2025-05-02 11:00",
+    "duration_h": 8,
+    "priority": 2,
+    "equipment": {
+      "lines": [
+        258
+      ],
+      "switches": [],
+      "trafos": []
+    },
+    "equipment_counts": {
+      "lines": 1,
+      "switches": 0,
+      "trafos": 0
+    },
+    "affected_buses": [
+      234
+    ],
+    "needs_transfer": true,
+    "desc": "节点YTLSZBQZTYWLY1ZBGD_308(234)检修计划",
+    "created_at": "2026-04-11T13:21:48.984669",
+    "status": "pending"
+  },
+  {
+    "task_id": 14,
+    "task_type": "node",
+    "feeder_id": 1,
+    "node_id": 304,
+    "node_name": "TBWLZYZHFSD_371",
+    "action": "检修",
+    "start_time": "2025-05-11 17:00",
+    "duration_h": 4,
+    "priority": 3,
+    "equipment": {
+      "lines": [
+        296,
+        304
+      ],
+      "switches": [],
+      "trafos": []
+    },
+    "equipment_counts": {
+      "lines": 2,
+      "switches": 0,
+      "trafos": 0
+    },
+    "affected_buses": [
+      304
+    ],
+    "needs_transfer": true,
+    "desc": "节点TBWLZYZHFSD_371(304)检修计划",
+    "created_at": "2026-04-11T13:21:48.989209",
+    "status": "pending"
+  },
+  {
+    "task_id": 15,
+    "task_type": "node",
+    "feeder_id": 2,
+    "node_id": 73,
+    "node_name": "YTJMCGSZYDLQGMD_163",
+    "action": "检修",
+    "start_time": "2025-05-05 11:00",
+    "duration_h": 4,
+    "priority": 2,
+    "equipment": {
+      "lines": [
+        115,
+        145
+      ],
+      "switches": [],
+      "trafos": []
+    },
+    "equipment_counts": {
+      "lines": 2,
+      "switches": 0,
+      "trafos": 0
+    },
+    "affected_buses": [
+      73
+    ],
+    "needs_transfer": true,
+    "desc": "节点YTJMCGSZYDLQGMD_163(73)检修计划",
+    "created_at": "2026-04-11T13:21:48.993726",
+    "status": "pending"
+  },
+  {
+    "task_id": 16,
+    "task_type": "line",
+    "feeder_id": 2,
+    "line_id": 17,
+    "from_bus": 

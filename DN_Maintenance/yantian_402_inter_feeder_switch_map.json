@@ -1,0 +1,82 @@
+{
+  "4": [
+    {
+      "with_feeder": 3,
+      "switch_pair": [
+        12
+      ],
+      "line": 189,
+      "bus1": 96,
+      "bus2": 152
+    },
+    {
+      "with_feeder": 1,
+      "switch_pair": [
+        27
+      ],
+      "line": 400,
+      "bus1": 331,
+      "bus2": 332
+    }
+  ],
+  "1": [
+    {
+      "with_feeder": 2,
+      "switch_pair": [
+        25
+      ],
+      "line": 398,
+      "bus1": 6,
+      "bus2": 302
+    },
+    {
+      "with_feeder": 2,
+      "switch_pair": [
+        29
+      ],
+      "line": 402,
+      "bus1": 337,
+      "bus2": 338
+    }
+  ],
+  "3": [
+    {
+      "with_feeder": 2,
+      "switch_pair": [
+        28
+      ],
+      "line": 401,
+      "bus1": 333,
+      "bus2": 334
+    }
+  ],
+  "2": [
+    {
+      "with_feeder": 1,
+      "switch_pair": [
+        25
+      ],
+      "line": 398,
+      "bus1": 302,
+      "bus2": 6
+    },
+    {
+      "with_feeder": 1,
+      "switch_pair": [
+        29
+      ],
+      "line": 402,
+      "bus1": 338,
+      "bus2": 337
+    },
+    {
+      "with_feeder": 3,
+      "switch_pair": [
+        28
+      ],
+      "line": 401,
+      "bus1": 334,
+      "bus2": 333
+    }
+  ]
+}
