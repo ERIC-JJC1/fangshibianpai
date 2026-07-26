@@ -13,6 +13,13 @@ import pandas as pd
 from datetime import datetime
 import itertools
 import pandapower.topology as top
+from task_definition import (
+    DEFAULT_EVAL_WINDOW_DAYS,
+    PLANNING_HOURS,
+    TARGET_HORIZON_DAYS,
+    build_task_definition_metadata,
+    resolve_eval_window_days,
+)
 
 # 设定馈线之间的联络开关
 # 这里只是示意，实际你可以灵活组合——哪个馈线因哪条支路可转供到哪个邻馈线，哪些开关需要操作
@@ -189,7 +196,7 @@ def build_region_assets(net, feeders_bus_sets):
 class GridMaintenanceEnv(MultiAgentEnv):
         
 
-    def __init__(self, net, initial_tasks, forecast_loads, horizon_days=7, window_size=3):
+    def __init__(self, net, initial_tasks, forecast_loads, eval_window_days=None, horizon_days=None, window_size=3):
 
         super().__init__()
         self.net = net
@@ -219,11 +226,20 @@ class GridMaintenanceEnv(MultiAgentEnv):
         self.agents = list(range(self.agent_num))
         self.tasks_all = [dict(t) for t in initial_tasks]
         self.forecast_loads = forecast_loads
-        self.horizon = horizon_days
+        self.target_horizon_days = TARGET_HORIZON_DAYS
+        self.eval_window_days = resolve_eval_window_days(
+            eval_window_days=eval_window_days,
+            horizon_days=horizon_days,
+        )
+        self.horizon = self.eval_window_days
         self.window_size = window_size
-        self.day_num = 7
-        self.hours = list(range(6, 19))  # 6-18点，共13小时
-        self.time_slots = self.day_num * len(self.hours)  # 91
+        self.day_num = self.eval_window_days
+        self.hours = list(PLANNING_HOURS)
+        self.time_slots = self.day_num * len(self.hours)
+        self.task_definition_metadata = build_task_definition_metadata(
+            eval_window_days=self.eval_window_days,
+            planning_horizon_days=TARGET_HORIZON_DAYS,
+        )
 
         for task in initial_tasks:
             # 先判断bus，再看line再看switch/trafo（如果有多个，只判第一个bus或主设备，可根据实际需求自定义）
@@ -475,5 +491,6 @@ class GridMaintenanceEnv(MultiAgentEnv):
             "obs_shape": self.get_obs_size(),
             "n_actions": self.get_total_actions(),
             "n_agents": self.agent_num,
-            "episode_limit": self.episode_limit
+            "episode_limit": self.episode_limit,
+            **self.task_definition_metadata,
         }

@@ -1,0 +1,13 @@
+# 项目依赖
+pandas==2.3.3
+numpy==2.3.5
+pandapower==3.3.0
+networkx==3.6.1
+joblib==1.4.2
+matplotlib==3.9.2
+json5==0.9.6
+# 用于多智能体强化学习
+gym==0.17.2
+# 用于并行计算
+# 用于数据处理
+openpyxl==3.1.5

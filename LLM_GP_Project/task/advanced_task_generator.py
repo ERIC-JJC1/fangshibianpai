@@ -271,7 +271,7 @@ def generate_realistic_maintenance_plan(
     n_single_switches=5, # 单独开关任务数量
     n_single_trafos=1,  # 单独变压器任务数量
     start_date="2025-06-01",
-    days_span=7,       # 计划跨度天数
+    days_span=30,      # 正式计划跨度天数
     seed=None,
 ):
     """

@@ -97,7 +97,7 @@ def generate_realistic_maintenance_plan(
     n_single_switches, # 单独开关任务数量   
     n_single_trafos,  # 单独变压器任务数量  
     start_date="2025-05-01",  
-    days_span=7,      # 计划跨度天数  
+    days_span=30,     # 正式计划跨度天数  
     seed=None,  
     validate_with_powerflow=False,  # 是否使用潮流计算验证  
     resolve_conflicts=False        # 是否自动解决冲突  
@@ -929,7 +929,7 @@ if __name__ == "__main__":
         n_single_switches=5,   # 4个单独开关冷备用  
         n_single_trafos=1,     # 1个变压器冷备用  
         start_date="2025-05-01",  
-        days_span=7,           # 计划跨越7天  
+        days_span=30,          # 正式计划跨越30天，7天仅用于代理评测窗口  
         seed=123,  
         validate_with_powerflow=False,  # 启用潮流验证  
         resolve_conflicts=False          # 启用冲突解决  

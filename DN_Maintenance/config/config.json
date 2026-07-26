@@ -1,0 +1,16 @@
+{
+    "data_dir": ".",
+    "log_level": "INFO",
+    "parallel_jobs": -1,
+    "cache_enabled": true,
+    "task_library_path": "task_library.json",
+    "search_steps": 100,
+    "target_horizon_days": 30,
+    "planning_horizon_days": 30,
+    "eval_window_days": 7,
+    "slots_per_day": 13,
+    "target_total_slots": 390,
+    "eval_total_slots": 91,
+    "task_definition": "30-day maintenance scheduling",
+    "benchmark_mode": "7-day proxy benchmark for 30-day planning"
+}

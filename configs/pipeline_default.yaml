@@ -1,0 +1,30 @@
+run:
+  seed: 101
+  output_root: results/pipeline_runs
+  candidate_policy: expanded
+  eval_window_days: 7
+  planning_horizon_days: 30
+
+data:
+  converted_root: data/converted_feeder_groups
+  default_feeder_group: 馈线组15
+
+models:
+  old_ckpt: LLM_GP_Project/checkpoints/contrastive_discriminator/best_model
+  progress_ckpt: LLM_GP_Project/checkpoints/contrastive_discriminator/best_model
+  progress_ckpt_template: LLM_GP_Project/checkpoints/feederwise_glm9b_progress_critic_trace_distilled_20260519_v3/{feeder}/model/glm9b_lora_from_base/best_model
+  enable_llm_sidecar: true
+
+planner:
+  search_mutation_steps: 2
+  safe_shortlist_k: 5
+  max_candidate_pool: 16
+  max_activations_per_case: 5
+
+full:
+  feeder_groups:
+    - 馈线组15
+    - 馈线组18
+  seeds:
+    - 101
+  note: Default full mode is intentionally small. Increase feeder_groups/seeds explicitly for large studies.

@@ -1,0 +1,29 @@
+batch_size: 32
+buffer_size: 32000
+env: dn_maintenance
+env_args:
+  data_dir: /home/wzseu/JJC_project/fangshibianpai/DN_Maintenance
+  target_horizon_days: 30
+  planning_horizon_days: 30
+  eval_window_days: 7
+  slots_per_day: 13
+  target_total_slots: 390
+  eval_total_slots: 91
+  window_size: 3
+epsilon_anneal_time: 50000
+epsilon_finish: 0.05
+epsilon_start: 1.0
+gamma: 0.99
+hidden_dim: 64
+log_interval: 2000
+lr: 0.0005
+mixing_embed_dim: 32
+rnn_hidden_dim: 64
+save_model: true
+save_model_interval: 100000
+seed: 12345
+t_max: 10000
+test_interval: 1000
+test_nepisode: 32
+use_cuda: true
+use_tensorboard: true
